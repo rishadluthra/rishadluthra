@@ -1,8 +1,8 @@
 ## Hi there 👋, I'm Rishad
 
-I'm a recent Computer Science and Economics graduate from the University of Waterloo with a passion for building impactful software. I enjoy working across the stack—from backend services to frontend interfaces—and thrive in collaborative, fast-paced environments.
+I'm a Software Engineer at Decoda Health (YC23) on the Customer Success team, where I help architect and ship features for the best AI-Native EMR out there.
 
-I’m currently working as a **Software Engineer at Decoda Health (YC23)** on the Customer Success team, where I help architect and ship features for the best AI-Native EMR out there.
+I'm passionate about building impactful software and enjoy working across the stack, from backend services to frontend interfaces. I thrive in collaborative, fast-paced environments.
 
 ### 💼 Previous Experience
 - Softawre Engineeer @ Trival (formerly TriviaLinked)
